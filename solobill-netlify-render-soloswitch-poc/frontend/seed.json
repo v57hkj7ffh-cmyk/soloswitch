@@ -1,0 +1,266 @@
+{
+  "postcode": "3013",
+  "currency": "AUD",
+  "bills": [
+    {
+      "group": "Household Bills",
+      "name": "Power (12m ave)",
+      "monthly": 140.0,
+      "provider": "Ovo Energy",
+      "plan": "The Free 3 Plan",
+      "status": "Active"
+    },
+    {
+      "group": "Household Bills",
+      "name": "Gas (12m ave)",
+      "monthly": 45.0,
+      "provider": "AGL",
+      "plan": "Smart Saver",
+      "status": "Active"
+    },
+    {
+      "group": "Household Bills",
+      "name": "Water (12m ave)",
+      "monthly": 0.0,
+      "provider": "GWS",
+      "plan": "",
+      "status": "Active"
+    },
+    {
+      "group": "Household Bills",
+      "name": "Internet",
+      "monthly": 68.9,
+      "provider": "Tangerine",
+      "plan": "Speedy Max (NBN 500/50)",
+      "status": "Active"
+    },
+    {
+      "group": "Subscriptions",
+      "name": "Netflix",
+      "monthly": 9.99,
+      "provider": "Netflix",
+      "plan": "Standard with Ads",
+      "status": "Active"
+    },
+    {
+      "group": "Subscriptions",
+      "name": "Apple Music",
+      "monthly": 19.95,
+      "provider": "Apple",
+      "plan": "Family",
+      "status": "Active"
+    },
+    {
+      "group": "Subscriptions",
+      "name": "iCloud",
+      "monthly": 14.95,
+      "provider": "Apple",
+      "plan": "2TB",
+      "status": "Active"
+    },
+    {
+      "group": "Subscriptions",
+      "name": "ChatGPT",
+      "monthly": 29.99,
+      "provider": "OpenAI",
+      "plan": "Plus",
+      "status": "Active"
+    },
+    {
+      "group": "Subscriptions",
+      "name": "Flighty",
+      "monthly": 6.58,
+      "provider": "Flighty",
+      "plan": "Pro",
+      "status": "Active"
+    },
+    {
+      "group": "Subscriptions",
+      "name": "HBO Max",
+      "monthly": 11.99,
+      "provider": "TimeWarner",
+      "plan": "",
+      "status": "Active"
+    },
+    {
+      "group": "Subscriptions",
+      "name": "YouTube Premium",
+      "monthly": 16.99,
+      "provider": "YouTube",
+      "plan": "Premium",
+      "status": "Active"
+    },
+    {
+      "group": "Subscriptions",
+      "name": "Spotify",
+      "monthly": 22.99,
+      "provider": "Spotify",
+      "plan": "Duo",
+      "status": "Active"
+    },
+    {
+      "group": "Subscriptions",
+      "name": "Prime",
+      "monthly": 6.58,
+      "provider": "Amazon",
+      "plan": "Prime",
+      "status": "Active"
+    },
+    {
+      "group": "Subscriptions",
+      "name": "Prime Ad Free",
+      "monthly": 2.99,
+      "provider": "Amazon",
+      "plan": "Ad Free",
+      "status": "Active"
+    },
+    {
+      "group": "Mobile",
+      "name": "Mobile - Andy",
+      "monthly": 55.0,
+      "provider": "Optus",
+      "plan": "Small Optus Choice Plus",
+      "status": "Active"
+    },
+    {
+      "group": "Mobile",
+      "name": "Mobile - Ella",
+      "monthly": 69.0,
+      "provider": "Optus",
+      "plan": "Optus Plus Promo Plan",
+      "status": "Active"
+    },
+    {
+      "group": "Finance",
+      "name": "Mortgage",
+      "monthly": 4279.0,
+      "provider": "Westpac",
+      "plan": "Rocket Repay",
+      "status": "Active"
+    },
+    {
+      "group": "Finance",
+      "name": "Tesla - lease payment",
+      "monthly": 800.0,
+      "provider": "Novated Lease Australia",
+      "plan": "",
+      "status": "Active"
+    },
+    {
+      "group": "Insurance",
+      "name": "Tesla - Insurance",
+      "monthly": 155.68,
+      "provider": "AAMI",
+      "plan": "Comprehensive",
+      "status": "Active"
+    },
+    {
+      "group": "Insurance",
+      "name": "Tesla - Rego",
+      "monthly": 77.56,
+      "provider": "VicRoads",
+      "plan": "",
+      "status": "Active"
+    },
+    {
+      "group": "Insurance",
+      "name": "Toyota - Insurance",
+      "monthly": 26.25,
+      "provider": "",
+      "plan": "",
+      "status": "Active"
+    },
+    {
+      "group": "Insurance",
+      "name": "Toyota - Rego",
+      "monthly": 77.56,
+      "provider": "",
+      "plan": "",
+      "status": "Active"
+    },
+    {
+      "group": "Health & Family",
+      "name": "Gym - Andy",
+      "monthly": 86.45,
+      "provider": "Anytime Fitness",
+      "plan": "",
+      "status": "Active"
+    },
+    {
+      "group": "Health & Family",
+      "name": "Daycare - Alex",
+      "monthly": 763.1,
+      "provider": "",
+      "plan": "",
+      "status": "Active"
+    },
+    {
+      "group": "Health & Family",
+      "name": "Private Health Insurance - Andy",
+      "monthly": 106.4,
+      "provider": "Frank Health",
+      "plan": "Frank Freedom Starter Flexi Bundle (Basic)",
+      "status": "Active"
+    },
+    {
+      "group": "Health & Family",
+      "name": "Private Health Insurance - Ella",
+      "monthly": 106.4,
+      "provider": "",
+      "plan": "",
+      "status": "Active"
+    },
+    {
+      "group": "Health & Family",
+      "name": "Cleaner",
+      "monthly": 195.0,
+      "provider": "",
+      "plan": "",
+      "status": "Active"
+    }
+  ],
+  "offers": [
+    {
+      "category": "Internet",
+      "provider": "Aussie Broadband",
+      "plan": "NBN 500/50",
+      "monthly": 64.9,
+      "rating": 4.3
+    },
+    {
+      "category": "Internet",
+      "provider": "Superloop",
+      "plan": "NBN 500/50",
+      "monthly": 62.9,
+      "rating": 3.9
+    },
+    {
+      "category": "Mobile - Andy",
+      "provider": "Boost Mobile",
+      "plan": "25GB",
+      "monthly": 45.0,
+      "rating": 4.4
+    },
+    {
+      "category": "Mobile - Andy",
+      "provider": "Amaysim",
+      "plan": "32GB",
+      "monthly": 39.0,
+      "rating": 4.1
+    },
+    {
+      "category": "Power (12m ave)",
+      "provider": "Red Energy",
+      "plan": "Saver",
+      "monthly": 132.0,
+      "rating": 4.2
+    },
+    {
+      "category": "Gas (12m ave)",
+      "provider": "Origin Energy",
+      "plan": "Saver",
+      "monthly": 41.0,
+      "rating": 4.0
+    }
+  ]
+}
